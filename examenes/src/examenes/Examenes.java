@@ -20,11 +20,11 @@ public class Examenes {
     public static void main(String[] args) {
 
         //Se agrega los String de entrada y regex de la expresion regular
-        String entrada = "El lenguaje Java es excelente. HTML y CSS son tecnologias-web\n." +
-                 "El valor de PI es=3.1416.Los números 42 y 0.5 son ejemplos.\n" +
-                 "HOLA,MUNDO. Una palabra como eStUdIo es válida.67-5.4.3\n" +
-                 "Esto es un texto de prueba 3. .5 12a 51 50 holaMundo A B C "
-                 "MINUSCULAS minusculas MIXto mIxto 123 45.67 .78 99";
+        String entrada = "El lenguaje Java es excelente. HTML y CSS son tecnologias-web\n."
+                + "El valor de PI es=3.1416.Los números 42 y 0.5 son ejemplos.\n"
+                + "HOLA,MUNDO. Una palabra como eStUdIo es válida.67-5.4.3\n"
+                +"Esto es un texto de prueba. 3. .5 12a 51-50 holaMundo. A B C \n" 
+                + "MINUSCULAS minusculas MIXto mIxto 123 45.67 .78 99.";
 
         String regex = "([0-9]+\\.[0-9]+|[0-9]+)|" //Grupo 1: Números (enteros o decimales) 
                 + "([A-Za-z]*[A-Z]+[A-Za-z]*[a-z]+[A-Za-z]*)|" //Grupo 2: Palabras mixtas (mayúsculas y minúsculas combinadas) 
