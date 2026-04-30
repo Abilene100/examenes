@@ -4,6 +4,10 @@
  */
 package examenes;
 
+import java.util.ArrayList;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
 /**
  *
  * @author abile
@@ -25,7 +29,15 @@ public class Examenes {
                 + "([A-Za-z]*[A-Z]+[A-Za-z]*[a-z]+[A-Za-z]*)|" //Grupo 2: Palabras mixtas (mayúsculas y minúsculas combinadas) 
                 + "([A-Z]{2,})|" //Grupo 3: Palabras solo mayúsculas 
                 + "([a-z]{2,})|" //Grupo 4: Palabras solo minúsculas 
-                + "([A-Za-z0-9\\.]+)"; //Invalidos  
+                + "([A-Za-z0-9\\.]+)"; //Invalidos 
+        
+        Pattern pattern = Pattern.compile(regex);
+        Matcher matcher = pattern.matcher(entrada);
+        
+        ArrayList<String> numeros = new ArrayList<String>();
+        ArrayList<String> mixtos = new ArrayList<String<();
+        
+        
         
         
         
