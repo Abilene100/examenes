@@ -19,6 +19,8 @@ public class Examenes {
      */
     public static void main(String[] args) {
 
+//Se agrega los String de entrada y regex de la expresion regular
+
         String entrada = "El lenguaje Java es excelente. HTML y CSS son tecnologias web "
                 + "El valor de PI es 3.1416 Los numeros 42 y 0.5 son ejemplos "
                 + "HOLA MUNDO Una palabra como eStUdIo es valida 67 5.4.3 "
@@ -31,11 +33,17 @@ public class Examenes {
                 + "([a-z]{2,})|" //Grupo 4: Palabras solo minúsculas 
                 + "([A-Za-z0-9\\.]+)"; //Invalidos 
         
+//Implementar el analisis con el uso del matcher.group
         Pattern pattern = Pattern.compile(regex);
         Matcher matcher = pattern.matcher(entrada);
         
         ArrayList<String> numeros = new ArrayList<String>();
-        ArrayList<String> mixtos = new ArrayList<String<();
+        ArrayList<String> mixto = new ArrayList<String>();
+        ArrayList<String> mayusculas = new ArrayList<String>(); 
+        ArrayList<String> minusculas = new ArrayList<String>();
+        
+        
+        
         
         
         
