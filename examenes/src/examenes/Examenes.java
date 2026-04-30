@@ -43,7 +43,7 @@ public class Examenes {
         ArrayList<String> minusculas = new ArrayList<String>();
 
         //Mostrar resultados 
-        System.out.println("Invalidos:");
+        System.out.println("INVALIDOS:");
 
         while (matcher.find()) {
             if (matcher.group(1) != null) {
@@ -62,11 +62,7 @@ public class Examenes {
                 System.out.println(matcher.group(5));
             }
         }
-
-        System.out.println("Numeros:" + numeros);
-        System.out.println("Mixto" + mixto);
-        System.out.println("Mayusculas:" + mayusculas);
-        System.out.println("Minuscula:" + minusculas);
+        
     }
 
 }
