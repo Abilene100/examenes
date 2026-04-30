@@ -8,14 +8,28 @@ package examenes;
  *
  * @author abile
  */
-public class Examenes { 
+public class Examenes {
 
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-         
+
+        String entrada = "El lenguaje Java es excelente. HTML y CSS son tecnologias web "
+                + "El valor de PI es 3.1416 Los numeros 42 y 0.5 son ejemplos "
+                + "HOLA MUNDO Una palabra como eStUdIo es valida 67 5.4.3 "
+                + "Esto es un texto de prueba 3. .5 12a 51 50 holaMundo A B C "
+                + "MINUSCULAS minusculas MIXto mIxto 123 45.67 .78 99";
+
+        String regex = "([0-9]+\\.[0-9]+|[0-9]+)|" //Grupo 1: Números (enteros o decimales) 
+                + "([A-Za-z]*[A-Z]+[A-Za-z]*[a-z]+[A-Za-z]*)|" //Grupo 2: Palabras mixtas (mayúsculas y minúsculas combinadas) 
+                + "([A-Z]{2,})|" //Grupo 3: Palabras solo mayúsculas 
+                + "([a-z]{2,})|" //Grupo 4: Palabras solo minúsculas 
+                + "([A-Za-z0-9\\.]+)"; //Invalidos  
         
+        
+        
+
     }
-    
+
 }
